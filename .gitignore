@@ -1,0 +1,19 @@
+# .gitignore
+
+# Ignore environment variables
+.env
+
+# Python cache / build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environments
+venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
